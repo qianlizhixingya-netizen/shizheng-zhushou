@@ -3,7 +3,7 @@
     "title": "时政研习室",
     "issueDate": "2026-12-26",
     "latestDate": "2026-12-26",
-    "updatedAt": "2026-12-26T15:53:00.823Z",
+    "updatedAt": "2026-12-26T22:58:48.822Z",
     "timezone": "Asia/Shanghai",
     "schedule": "每日北京时间 06:30",
     "generatedBy": "scripts/update-news.mjs（无 AI API 调用）",
@@ -1159,7 +1159,7 @@
           "articleId": "a-99d5222c64"
         }
       ],
-      "updatedAt": "2026-12-26T15:53:00.819Z"
+      "updatedAt": "2026-12-26T22:58:48.819Z"
     },
     {
       "date": "2026-12-25",
@@ -1640,7 +1640,7 @@
           "articleId": "a-6669016fb5"
         }
       ],
-      "updatedAt": "2026-12-26T15:53:00.818Z"
+      "updatedAt": "2026-12-26T22:58:48.819Z"
     },
     {
       "date": "2026-12-26",
@@ -2857,7 +2857,7 @@
         "unknown": true
       },
       "verified": true,
-      "fetchedAt": "2026-12-26T15:53:26.738Z"
+      "fetchedAt": "2026-12-26T22:59:13.980Z"
     },
     {
       "id": "job-6cf1617b26",
@@ -2887,7 +2887,7 @@
         "unknown": false
       },
       "verified": true,
-      "fetchedAt": "2026-12-26T15:53:26.728Z"
+      "fetchedAt": "2026-12-26T22:59:14.076Z"
     },
     {
       "id": "job-c024dfa097",
@@ -2917,11 +2917,11 @@
         "unknown": true
       },
       "verified": true,
-      "fetchedAt": "2026-12-26T15:53:26.660Z"
+      "fetchedAt": "2026-12-26T22:59:13.960Z"
     }
   ],
   "extrasMeta": {
-    "generatedAt": "2026-12-26T15:53:26.739Z",
+    "generatedAt": "2026-12-26T22:59:14.076Z",
     "taggedArticles": 0,
     "campusCount": 8,
     "jobCount": 3,
