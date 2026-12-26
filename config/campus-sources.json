@@ -1,0 +1,6 @@
+[
+  {"id":"zuel_notice","name":"中南财经政法大学通知公告","url":"https://www.zuel.edu.cn/notice/","enabled":true,"maxAgeDays":45,"include":"讲座|演出|音乐|晚会|话剧|歌手|主持|辩论|挑战杯|互联网\\+|创新大赛|数学竞赛|数模|四六级|雅思|托福|考试|报名|交换|交流|访学|公派|留学|奖学金|资助|项目|活动|论坛|学术|招募|征集|研究生|MPA|公共管理","exclude":"严正声明|首页大图|党委|巡视|巡察|人才招聘|招聘公告|拟聘|公示"},
+  {"id":"zuel_tw","name":"中南财经政法大学团委","url":"https://tw.zuel.edu.cn/","enabled":true,"maxAgeDays":45,"include":"讲座|演出|音乐|晚会|话剧|歌手|主持|辩论|竞赛|大赛|活动|招募|报名|公示|通知","exclude":"招聘|拟聘"},
+  {"id":"zuel_gjc","name":"中南财经政法大学国际交流部","url":"https://gjc.zuel.edu.cn/","enabled":true,"maxAgeDays":60,"include":"交换|交流|访学|公派|留学|项目|报名|奖学金|资助|港澳台|国际","exclude":"招聘|拟聘"},
+  {"id":"zuel_yjsy","name":"中南财经政法大学研究生院","url":"https://yjsy.zuel.edu.cn/","enabled":true,"maxAgeDays":60,"include":"研究生|MPA|论坛|竞赛|创新|交流|访学|奖学金|资助|报名|讲座|考试|四六级","exclude":"招聘|拟聘"}
+]

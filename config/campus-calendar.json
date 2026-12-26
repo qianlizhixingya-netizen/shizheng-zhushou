@@ -1,0 +1,10 @@
+[
+  {"id":"innovation-contest","category":"competition","title":"中国国际大学生创新大赛（原“互联网＋”）","when":"每年春季启动，校赛一般早于省赛","organizer":"教育部等","audience":"高校学生","fee":"以官方通知为准","url":"https://cy.ncss.cn/","note":"总决赛和校赛时间每年调整，请以学校和官网通知为准。","pinned":true},
+  {"id":"challenge-cup","category":"competition","title":"“挑战杯”全国大学生课外学术科技作品竞赛","when":"分年度举办，校内选拔通常提前数月","organizer":"共青团中央等","audience":"高校学生","fee":"以官方通知为准","url":"https://www.tiaozhanbei.net/","note":"先找校团委通知，再按学校系统提交。","pinned":true},
+  {"id":"cet","category":"exam","title":"全国大学英语四、六级考试（CET）","when":"每年上半年、下半年各一次","organizer":"教育部教育考试院","audience":"符合报考条件的在校生","fee":"以报名系统为准","url":"https://cet.neea.edu.cn/","note":"报名窗口较短，通常由学校教务处发布。","pinned":true},
+  {"id":"ielts","category":"exam","title":"雅思（IELTS）考试日历","when":"全年多个考试日期","organizer":"教育部教育考试院","audience":"社会考生及在校生","fee":"以官网为准","url":"https://ielts.neea.cn/","note":"可提前查看考位和报名截止日期。","pinned":false},
+  {"id":"toefl","category":"exam","title":"托福 iBT 考试日历","when":"全年多个考试日期","organizer":"教育部教育考试院","audience":"社会考生及在校生","fee":"以官网为准","url":"https://toefl.neea.cn/","note":"考位和考试形式以官网当期安排为准。","pinned":false},
+  {"id":"teacher","category":"exam","title":"中小学教师资格考试（NTCE）","when":"通常每年上半年、下半年各一次","organizer":"教育部教育考试院","audience":"符合学历和报考条件者","fee":"以各省公告为准","url":"https://ntce.neea.edu.cn/","note":"笔试、面试报名时间不同，需看本省公告。","pinned":false},
+  {"id":"ncre","category":"exam","title":"全国计算机等级考试（NCRE）","when":"通常每年上半年、下半年各一次","organizer":"教育部教育考试院","audience":"在校生及社会考生","fee":"以报名系统为准","url":"https://ncre.neea.edu.cn/","note":"开考科目和报名时间按各省级承办机构公告。","pinned":false},
+  {"id":"csc","category":"exchange","title":"国家留学基金委公派与交流项目","when":"按项目简章分批申报","organizer":"国家留学基金管理委员会","audience":"符合项目条件的学生和教师","fee":"部分项目资助国际旅费或生活费","url":"https://www.csc.edu.cn/","note":"“资助”不等于全部免费，需逐项看简章。","pinned":true}
+]

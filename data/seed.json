@@ -1,0 +1,484 @@
+{
+  "days": {
+    "2026-12-26": {
+      "label": "周末早报",
+      "articles": [
+        {
+          "category": "china",
+          "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089717.htm",
+          "source": "中国政府网",
+          "score": 100,
+          "publishedAt": "2026-12-25",
+          "excerpt": "中共中央政治局于12月24日至25日召开民主生活会，围绕巩固拓展树立和践行正确政绩观学习教育成果，持之以恒推进全面从严治党，结合思想和工作实际进行自我检视、党性分析，开展批评和自我批评。"
+        },
+        {
+          "category": "china",
+          "title": "财政政策如何更加积极有效——解读2027年财政工作新看点",
+          "url": "https://www.gov.cn/zhengce/202612/content_7089712.htm",
+          "source": "中国政府网",
+          "score": 95,
+          "publishedAt": "2026-12-25",
+          "excerpt": "中央经济工作会议提出，要实施更加积极有效的财政政策。明年将扩大支出规模，合理分配新增地方政府债务限额，加强财政金融协同，优化支出结构，加大对地方转移支付力度。"
+        },
+        {
+          "category": "china",
+          "title": "谌贻琴在湖北调研时强调 强化就业优先政策加力稳就业 促进家政服务业提质扩容",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089711.htm",
+          "source": "中国政府网",
+          "score": 91,
+          "publishedAt": "2026-12-25",
+          "excerpt": "要把实施扩大内需战略和就业优先战略摆在突出位置，千方百计扩大就业容量，优化就业结构；充分挖掘新质生产力、新兴消费等领域岗位空间，加大对高校毕业生等重点群体的就业支持力度。"
+        },
+        {
+          "category": "china",
+          "title": "习近平主席促进中外人民友好事业谱新篇",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089778.htm",
+          "source": "中国政府网",
+          "score": 89,
+          "excerpt": ""
+        },
+        {
+          "category": "china",
+          "title": "完善民企参与国家重大项目建设长效机制，有关负责人就实施方案答问",
+          "url": "https://www.gov.cn/zhengce/202612/content_7089523.htm",
+          "source": "中国政府网",
+          "score": 87,
+          "excerpt": ""
+        },
+        {
+          "category": "china",
+          "title": "习近平对全国老干部工作作出重要指示",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089547.htm",
+          "source": "中国政府网",
+          "score": 84,
+          "excerpt": ""
+        },
+        {
+          "category": "china",
+          "title": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089564.htm",
+          "source": "中国政府网",
+          "score": 81,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "年终报道丨2026，世界经济在变局中承压前行",
+          "url": "https://www.news.cn/world/20261226/76430f76a59e41e29bbe917537752b0f/c.html",
+          "source": "新华网",
+          "score": 94,
+          "publishedAt": "2026-12-26",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长",
+          "url": "https://news.un.org/zh/story/2026/12/1143405",
+          "source": "联合国新闻",
+          "score": 91,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "日本政务平台再遭入侵 约30万人信息或外泄",
+          "url": "https://www.news.cn/world/20261226/7d8350f41e2549ecb9a9039630746f1b/c.html",
+          "source": "新华网",
+          "score": 86,
+          "publishedAt": "2026-12-26",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "网络犯罪威胁日益加剧，联合国敦促各国批准《打击网络犯罪公约》",
+          "url": "https://news.un.org/zh/story/2026/12/1143411",
+          "source": "联合国新闻",
+          "score": 84,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "普京签署总统令征兵28.6万人",
+          "url": "https://www.news.cn/world/20261226/84cfe75e19994766a25f455836532df6/c.html",
+          "source": "新华网",
+          "score": 78,
+          "publishedAt": "2026-12-26",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "科研人员提出多模态表征泛化学习方法",
+          "url": "https://www.cas.cn/syky/202612/t20261225_5127397.shtml",
+          "source": "中国科学院",
+          "score": 83,
+          "publishedAt": "2026-12-25",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "中国代表团参加第十一届金砖国家青年科学家论坛并取得优异成绩",
+          "url": "https://www.most.gov.cn/kjbgz/202612/t20261216_197919.html",
+          "source": "科技部",
+          "score": 75,
+          "excerpt": ""
+        }
+      ]
+    },
+    "2026-12-25": {
+      "articles": [
+        {
+          "category": "china",
+          "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+          "source": "中国政府网",
+          "score": 89,
+          "excerpt": ""
+        },
+        {
+          "category": "china",
+          "title": "商务部：将进一步优化消费品以旧换新实施机制",
+          "url": "https://www.gov.cn/lianbo/202612/content_7089655.htm",
+          "source": "中国政府网",
+          "score": 86,
+          "publishedAt": "2026-12-24",
+          "excerpt": "今年消费品以旧换新政策带动相关商品销售超2.4万亿元、惠及超3亿人次。明年将强化精准分类施策，加快智能产品推广应用，全链条扩大汽车消费，实施零售业创新提升工程。"
+        },
+        {
+          "category": "china",
+          "title": "向困难群众发放一次性生活补助工作已有序完成",
+          "url": "https://www.gov.cn/lianbo/202612/content_7089659.htm",
+          "source": "中国政府网",
+          "score": 84,
+          "excerpt": ""
+        },
+        {
+          "category": "china",
+          "title": "关于医保个人账户跨省共济，国家医保局有回应",
+          "url": "https://www.gov.cn/hudong/202612/content_7089591.htm",
+          "source": "中国政府网",
+          "score": 82,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
+          "url": "https://www.news.cn/world/20261225/c8798c298af847db966a6d9286d7b0ee/c.html",
+          "source": "新华网",
+          "score": 90,
+          "publishedAt": "2026-12-25",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
+          "url": "https://www.news.cn/world/20261225/a6c1ac97cfaa46f29d6e7b2dc32a837e/c.html",
+          "source": "新华网",
+          "score": 87,
+          "publishedAt": "2026-12-25",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "中缅泰警方合作在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
+          "url": "https://www.news.cn/world/20261225/a2981c12748c46ed8f42f6a5b6859c0f/c.html",
+          "source": "新华网",
+          "score": 83,
+          "publishedAt": "2026-12-25",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "欧洲圣诞消费承压 经济复苏挑战重重",
+          "url": "https://www.news.cn/world/20261225/1eb7b3e4c59140349d4e6d65d1093056/c.html",
+          "source": "新华网",
+          "score": 76,
+          "publishedAt": "2026-12-25",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "中国科学院举办2026年高级技术经理人培训班",
+          "url": "https://www.cas.cn/rcjy/gz/202612/t20261225_5127450.shtml",
+          "source": "中国科学院",
+          "score": 76,
+          "publishedAt": "2026-12-25",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "科技部部长阴和俊会见国际热核聚变实验堆（ITER）组织总干事巴拉巴斯基一行",
+          "url": "https://www.most.gov.cn/kjbgz/202612/t20261214_197907.html",
+          "source": "科技部",
+          "score": 73,
+          "excerpt": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "articles": [
+        {
+          "category": "china",
+          "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+          "source": "中国政府网",
+          "score": 78,
+          "excerpt": ""
+        },
+        {
+          "category": "china",
+          "title": "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089392.htm",
+          "source": "中国政府网",
+          "score": 70,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "中国－中亚外长第七次会晤联合声明",
+          "url": "https://www.news.cn/silkroad/20261223/66ed34bc8c8f469fa084222bb5ce63e2/c.html",
+          "source": "新华网",
+          "score": 92,
+          "publishedAt": "2026-12-23",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "中俄经贸合作创造新历史的一年",
+          "url": "https://www.news.cn/world/20261224/1549476359db400e910291ba31f26a9f/c.html",
+          "source": "新华网",
+          "score": 83,
+          "publishedAt": "2026-12-24",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "王毅：中国中亚合作成色越来越足",
+          "url": "https://www.news.cn/silkroad/20261223/49fe848cd4c24bb18236aac4cd34e827/c.html",
+          "source": "新华网",
+          "score": 82,
+          "publishedAt": "2026-12-23",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "相知无远近，万里尚为邻——2026年“中非人文交流年”回望",
+          "url": "https://www.news.cn/world/20261224/b3f82d08199643ce8285b3d15a140242/c.html",
+          "source": "新华网",
+          "score": 72,
+          "publishedAt": "2026-12-24",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "电介质电容器研究获进展",
+          "url": "https://www.cas.cn/syky/202612/t20261224_5127264.shtml",
+          "source": "中国科学院",
+          "score": 75,
+          "publishedAt": "2026-12-24",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "广州能源所研发的外转塔式单点系泊系统通过中国船级社合规性认证",
+          "url": "https://www.cas.cn/cg/zh/202612/t20261224_5127268.shtml",
+          "source": "中国科学院",
+          "score": 74,
+          "publishedAt": "2026-12-24",
+          "excerpt": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "articles": [
+        {
+          "category": "china",
+          "title": "中西部农村“快递进村”问题，国家邮政局有回应",
+          "url": "https://www.gov.cn/hudong/202612/content_7089106.htm",
+          "source": "中国政府网",
+          "score": 76,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "日本防卫预算将连续第15年创新高",
+          "url": "https://www.news.cn/world/20261222/efab56c00cf64d1d80cb94ca31ffa334/c.html",
+          "source": "新华网",
+          "score": 81,
+          "publishedAt": "2026-12-22",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "内塔尼亚胡称离任前曾下令打伊朗",
+          "url": "https://www.news.cn/world/20261222/b6c1154dec524ab3a7a4cb638c431cfb/c.html",
+          "source": "新华网",
+          "score": 79,
+          "publishedAt": "2026-12-22",
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才",
+          "url": "https://www.news.cn/silkroad/20261223/a7711622ec6f407cae464a6d363e1352/c.html",
+          "source": "新华网",
+          "score": 73,
+          "publishedAt": "2026-12-23",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "中国科学院启动天文领域科研联合体建设试点",
+          "url": "https://www.cas.cn/yw/202612/t20261222_5127014.shtml",
+          "source": "中国科学院",
+          "score": 85,
+          "publishedAt": "2026-12-22",
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "研究解析非人灵长类视觉概念学习边界",
+          "url": "https://www.cas.cn/syky/202612/t20261223_5127102.shtml",
+          "source": "中国科学院",
+          "score": 77,
+          "publishedAt": "2026-12-23",
+          "excerpt": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "articles": [
+        {
+          "category": "china",
+          "title": "生产安全事故隐患排查治理条例",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+          "source": "中国政府网",
+          "score": 90,
+          "excerpt": ""
+        },
+        {
+          "category": "china",
+          "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+          "source": "中国政府网",
+          "score": 78,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "古特雷斯呼吁冲突各方选择和平，确保人道主义援助通道畅通",
+          "url": "https://news.un.org/zh/story/2026/12/1143404",
+          "source": "联合国新闻",
+          "score": 79,
+          "excerpt": ""
+        },
+        {
+          "category": "international",
+          "title": "联合国调查团：伊朗镇压抗议活动持续升级",
+          "url": "https://news.un.org/zh/story/2026/12/1143407",
+          "source": "联合国新闻",
+          "score": 75,
+          "excerpt": ""
+        },
+        {
+          "category": "academic",
+          "title": "中国代表团参加第十一届金砖国家青年科学家论坛并取得优异成绩",
+          "url": "https://www.most.gov.cn/kjbgz/202612/t20261216_197919.html",
+          "source": "科技部",
+          "score": 74,
+          "excerpt": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "articles": [
+        {
+          "category": "china",
+          "title": "李强主持召开国务院常务会议 听取公立医院改革工作进展情况汇报等",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089331.htm",
+          "source": "中国政府网",
+          "score": 96,
+          "publishedAt": "2026-12-18",
+          "excerpt": "会议听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。要坚持医疗、医保、医药协同发展和治理，深化零基预算改革，兜牢基层“三保”底线。"
+        }
+      ]
+    },
+    "2026-12-14": {
+      "articles": [
+        {
+          "category": "china",
+          "title": "聚焦中央经济工作会议｜中央财办有关负责同志详解2026年中央经济工作会议精神",
+          "url": "https://www.gov.cn/zhengce/202612/content_7088743.htm",
+          "source": "中国政府网",
+          "score": 99,
+          "publishedAt": "2026-12-14",
+          "excerpt": "中央经济工作会议12月9日至10日在北京举行。中央财办有关负责同志通过十问十答，围绕经济形势、宏观政策、扩大内需、转型升级、发展与安全、对外开放、就业民生和房地产市场等深入解读会议精神。"
+        }
+      ]
+    },
+    "2026-12-10": {
+      "articles": [
+        {
+          "category": "china",
+          "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+          "source": "中国政府网",
+          "score": 100,
+          "publishedAt": "2026-12-10",
+          "excerpt": "中央经济工作会议12月9日至10日在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作，提出实施更加积极有效的财政政策、适度宽松的货币政策，把扩大内需战略和就业优先战略摆在突出位置。"
+        },
+        {
+          "category": "china",
+          "title": "中央经济工作会议定调明年经济工作",
+          "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088363.htm",
+          "source": "中国政府网",
+          "score": 87,
+          "excerpt": ""
+        }
+      ]
+    }
+  },
+  "months": {
+    "2026-12": {
+      "status": "月末总结 · 持续更新",
+      "intro": "12月的政策主线围绕“稳增长、扩内需、稳就业、防风险”展开，同时把教育科技人才、人工智能治理与高水平对外开放放在更突出的位置。",
+      "keywords": ["中央经济工作会议", "扩大内需", "就业优先", "新质生产力", "积极财政政策", "人工智能治理", "高水平对外开放", "民生保障", "发展与安全", "公共卫生改革"],
+      "insights": [
+        "经济主线：中央经济工作会议部署2027年经济工作，强调实施更加积极有效的财政政策和适度宽松的货币政策，把扩大内需战略和就业优先战略摆在突出位置。",
+        "民生主线：从公立医院改革、医保个人账户跨省共济到困难群众一次性生活补助，政策着力点更强调普惠性、基础性和兜底性。",
+        "学术与高校主线：科研联合体、技术经理人和人工智能等议题，适合观察有组织科研、成果转化、人才培养与科技治理。",
+        "国际主线：全球经济承压、数字政府安全、网络犯罪治理与地区冲突并存，可把“全球治理赤字”和“数字治理能力”联系起来理解。"
+      ],
+      "timeline": [
+        { "date": "2026-12-09", "title": "中央经济工作会议在北京举行，部署2027年经济工作", "category": "china", "source": "中国政府网" },
+        { "date": "2026-12-14", "title": "聚焦中央经济工作会议｜中央财办有关负责同志详解会议精神", "category": "china", "source": "中国政府网" },
+        { "date": "2026-12-18", "title": "国务院常务会议研究公立医院改革、预算管理制度和防灾减灾工作", "category": "china", "source": "中国政府网" },
+        { "date": "2026-12-22", "title": "《生产安全事故隐患排查治理条例》公布", "category": "china", "source": "中国政府网" },
+        { "date": "2026-12-23", "title": "中国－中亚外长第七次会晤联合声明", "category": "international", "source": "新华网" },
+        { "date": "2026-12-24", "title": "国务院部署2027年元旦春节期间有关工作", "category": "china", "source": "中国政府网" },
+        { "date": "2026-12-25", "title": "财政政策如何更加积极有效——解读2027年财政工作新看点", "category": "china", "source": "中国政府网" },
+        { "date": "2026-12-25", "title": "中共中央政治局召开民主生活会", "category": "china", "source": "中国政府网" },
+        { "date": "2026-12-26", "title": "年终报道｜2026，世界经济在变局中承压前行", "category": "international", "source": "新华网" }
+      ],
+      "mpaTopics": [
+        { "title": "积极财政政策与地方财政可持续性", "detail": "研究问题：在“更加积极有效”的财政政策下，地方如何平衡扩支出、化债与基本民生保障？可结合财政分权、预算绩效管理，采用政策文本分析＋省级面板数据。" },
+        { "title": "就业优先政策的跨部门执行机制", "detail": "研究问题：人社、教育、产业与中小企业政策如何协同扩大就业容量？可用协同治理或政策工具视角，访谈地方人社部门与高校毕业生。" },
+        { "title": "公立医院改革的公益性保障与激励机制", "detail": "研究问题：财政补助、医保支付和药品集采如何共同影响公立医院行为？可做单案例过程追踪，数据来自医院年报、医保局与卫健委。" },
+        { "title": "人工智能应用对公共部门就业与能力结构的影响", "detail": "研究问题：基层政务人员如何感知并适应AI工具？可结合技术接受模型，采用问卷＋访谈，比较不同层级政府部门。" },
+        { "title": "数字政府建设中的外包风险与数据安全监管", "detail": "研究问题：政务平台外包后，责任边界和网络安全监管如何重建？可比较日本政务平台泄露事件与我国政务云管理，采用比较案例研究。" },
+        { "title": "科研联合体与技术经理人：有组织科研的治理机制", "detail": "研究问题：科研联合体如何分配资源、评价成果并促进转化？可结合协同治理与委托代理理论，访谈中科院院所和技术转移机构。" },
+        { "title": "社会救助的精准识别与基层执行偏差", "detail": "研究问题：一次性生活补助等政策如何在基层精准落地？可用街头官僚理论，比较街道、村社两级的执行流程与自由裁量。" },
+        { "title": "跨区域医保共济的公平性与可及性", "detail": "研究问题：医保个人账户跨省共济如何影响流动人口就医？可用安德森卫生服务利用模型，分析医保结算数据和访谈异地就医家庭。" }
+      ],
+      "examChecklist": [
+        "中央经济工作会议：时间、2027年经济工作总基调、积极财政政策与适度宽松货币政策。",
+        "扩大内需与消费：以旧换新、服务消费、银发经济、文旅康养、家政服务。",
+        "就业优先：高校毕业生、农民工、灵活就业人员、新就业形态、人工智能就业影响。",
+        "财政与预算：零基预算、基层“三保”、党政机关过紧日子、地方政府债务管理。",
+        "公立医院改革：医疗、医保、医药协同发展和治理，以公益性为导向。",
+        "发展与安全：安全生产隐患排查、防灾减灾、粮食能源与产业链供应链安全。",
+        "国际热点：世界经济承压、全球治理、数字政府安全、网络犯罪公约、地区冲突。",
+        "科技与教育：新质生产力、科研联合体、技术经理人、科技成果转化、青年科技人才。"
+      ]
+    }
+  }
+}

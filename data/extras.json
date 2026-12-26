@@ -1,0 +1,595 @@
+{
+  "generatedAt": "2026-12-26T14:43:40.455Z",
+  "examLibrary": [
+    {
+      "id": "gk-2021-dishi-community",
+      "year": 2021,
+      "exam": "国考",
+      "region": "全国",
+      "paper": "地市级",
+      "subject": "申论",
+      "theme": "社区治理与基层治理",
+      "topics": [
+        "社区治理",
+        "基层治理",
+        "社区服务",
+        "风林村",
+        "清河社区"
+      ],
+      "relation": "同主题",
+      "basis": "公开真题解析显示，本卷涉及风林村绿色发展、社区治理、人行道治理等材料。"
+    },
+    {
+      "id": "gk-2024-fusheng-oldvalue",
+      "year": 2024,
+      "exam": "国考",
+      "region": "全国",
+      "paper": "副省级",
+      "subject": "申论",
+      "theme": "旧事物焕发新价值",
+      "topics": [
+        "传统文化",
+        "老字号",
+        "非遗",
+        "传统产业",
+        "旧物"
+      ],
+      "relation": "同主题",
+      "basis": "公开真题解析显示，本卷大作文围绕挖掘旧物、传统文化与传统产业的新价值展开。"
+    },
+    {
+      "id": "jx-2024-xingzheng-law",
+      "year": 2024,
+      "exam": "省考",
+      "region": "江西",
+      "paper": "行政执法卷",
+      "subject": "申论",
+      "theme": "普法、执法与基层治理",
+      "topics": [
+        "行政执法",
+        "基层执法",
+        "普法",
+        "农药",
+        "废弃物",
+        "基层治理"
+      ],
+      "relation": "同主题",
+      "basis": "公开真题解析显示，本卷涉及普法、执法、基层治理及农药废弃物回收等材料。"
+    }
+  ],
+  "reciteCards": [
+    {
+      "id": "recite-employment-first",
+      "title": "就业优先：把“扩容”和“结构”一起讲",
+      "sourceTitle": "谌贻琴在湖北调研时强调 强化就业优先政策加力稳就业 促进家政服务业提质扩容",
+      "quote": "要把实施扩大内需战略和就业优先战略摆在突出位置，千方百计扩大就业容量，优化就业结构；充分挖掘新质生产力、新兴消费等领域岗位空间，加大对高校毕业生等重点群体的就业支持力度。",
+      "why": "一句话同时写出战略位置、总量与结构、岗位来源、重点群体，层次完整，动词有力度。",
+      "uses": [
+        "面试·综合分析",
+        "面试·对策题",
+        "申论·就业专题"
+      ],
+      "keywords": [
+        "就业容量",
+        "就业结构",
+        "岗位空间",
+        "重点群体"
+      ],
+      "tip": "先背“位置—容量—结构—岗位—群体”五层，再替换具体主题。",
+      "articleId": "c-a2a142e6e2",
+      "source": "中国政府网",
+      "publishedAt": "2026-12-25",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089711.htm",
+      "editionDate": "2026-12-26"
+    },
+    {
+      "id": "recite-fiscal-policy",
+      "title": "积极财政政策：四个动作说清政策力度",
+      "sourceTitle": "财政政策如何更加积极有效——解读2027年财政工作新看点",
+      "quote": "要实施更加积极有效的财政政策。明年将扩大支出规模，合理分配新增地方政府债务限额，加强财政金融协同，优化支出结构，加大对地方转移支付力度。",
+      "why": "“扩大、分配、协同、优化、加大”五个动词构成完整政策链条，不空喊口号。",
+      "uses": [
+        "申论·经济政策",
+        "面试·政策理解",
+        "常识·财政政策"
+      ],
+      "keywords": [
+        "支出规模",
+        "债务限额",
+        "财政金融协同",
+        "转移支付"
+      ],
+      "tip": "按“规模—债务—协同—结构—基层”顺序背，避免只记“更加积极”。",
+      "articleId": "c-309a3aebee",
+      "source": "中国政府网",
+      "publishedAt": "2026-12-25",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089712.htm",
+      "editionDate": "2026-12-26"
+    },
+    {
+      "id": "recite-public-hospital",
+      "title": "公立医院改革：记住“三医协同”",
+      "sourceTitle": "李强主持召开国务院常务会议 听取公立医院改革工作进展情况汇报等",
+      "quote": "要坚持医疗、医保、医药协同发展和治理，深化零基预算改革，兜牢基层“三保”底线。",
+      "why": "把医疗、医保、医药作为一个整体，再落到预算和基层保障，体现系统观念。",
+      "uses": [
+        "面试·医疗民生",
+        "申论·公共服务",
+        "MPA·社保就业"
+      ],
+      "keywords": [
+        "三医协同",
+        "零基预算",
+        "基层三保"
+      ],
+      "tip": "“三医”是主体，“零基预算”是资金方法，“基层三保”是底线。",
+      "articleId": "c-6109a6625f",
+      "source": "中国政府网",
+      "publishedAt": "2026-12-18",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089331.htm",
+      "editionDate": "2026-12-18"
+    },
+    {
+      "id": "recite-safety-prevention",
+      "title": "安全生产：从“事后处置”转向“事前预防”",
+      "sourceTitle": "生产安全事故隐患排查治理条例",
+      "quote": "为了深入排查治理生产安全事故隐患，提升排查治理质量和效果，推动安全生产治理模式向事前预防转型，防止和减少生产安全事故，保障人民群众生命和财产安全。",
+      "why": "“事前预防转型”是核心新表述，适合概括治理理念变化，也能自然衔接隐患排查和闭环责任。",
+      "uses": [
+        "面试·应急管理",
+        "申论·统筹发展和安全",
+        "MPA·风险治理"
+      ],
+      "keywords": [
+        "事前预防",
+        "隐患排查",
+        "治理模式转型",
+        "生命财产安全"
+      ],
+      "tip": "背“排查—质量—转型—防事故—保安全”因果链。",
+      "articleId": "c-2f29858092",
+      "source": "中国政府网",
+      "publishedAt": "2026-12-15",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+      "editionDate": "2026-12-22"
+    },
+    {
+      "id": "recite-economic-work-conference",
+      "title": "中央经济工作会议：一句话抓住总基调",
+      "sourceTitle": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "quote": "会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作，提出实施更加积极有效的财政政策、适度宽松的货币政策，把扩大内需战略和就业优先战略摆在突出位置。",
+      "why": "“总结—分析—部署”是会议类新闻的标准结构，后半句是财政、货币、内需、就业四个高频考点。",
+      "uses": [
+        "常识·经济工作",
+        "申论·高质量发展",
+        "面试·时政背景"
+      ],
+      "keywords": [
+        "积极财政",
+        "适度宽松",
+        "扩大内需",
+        "就业优先"
+      ],
+      "tip": "先背四个政策词，再用“总结—分析—部署”复述会议逻辑。",
+      "articleId": "c-8ed1c338a7",
+      "source": "中国政府网",
+      "publishedAt": "2026-12-10",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+      "editionDate": "2026-12-10"
+    },
+    {
+      "id": "recite-performance-view",
+      "title": "正确政绩观：党建类面试的规范表达",
+      "sourceTitle": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+      "quote": "围绕巩固拓展树立和践行正确政绩观学习教育成果，持之以恒推进全面从严治党，结合思想和工作实际进行自我检视、党性分析，开展批评和自我批评。",
+      "why": "“正确政绩观—全面从严治党—自我检视—党性分析—批评和自我批评”构成完整逻辑链。",
+      "uses": [
+        "面试·政治理论",
+        "面试·作风建设",
+        "申论·基层治理"
+      ],
+      "keywords": [
+        "正确政绩观",
+        "全面从严治党",
+        "自我检视",
+        "批评和自我批评"
+      ],
+      "tip": "不要只背“为民造福”；加上自我检视和批评与自我批评，内容才完整。",
+      "articleId": "c-dbabe4d448",
+      "source": "中国政府网",
+      "publishedAt": "2026-12-25",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089717.htm",
+      "editionDate": "2026-12-26"
+    }
+  ],
+  "campus": [
+    {
+      "id": "campus-innovation-contest",
+      "category": "competition",
+      "title": "中国国际大学生创新大赛（原“互联网＋”）",
+      "when": "每年春季启动，校赛一般早于省赛",
+      "organizer": "教育部等",
+      "audience": "高校学生",
+      "fee": "以官方通知为准",
+      "url": "https://cy.ncss.cn/",
+      "note": "总决赛和校赛时间每年调整，请以学校和官网通知为准。",
+      "pinned": true,
+      "source": "教育部等",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "总决赛和校赛时间每年调整，请以学校和官网通知为准。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-challenge-cup",
+      "category": "competition",
+      "title": "“挑战杯”全国大学生课外学术科技作品竞赛",
+      "when": "分年度举办，校内选拔通常提前数月",
+      "organizer": "共青团中央等",
+      "audience": "高校学生",
+      "fee": "以官方通知为准",
+      "url": "https://www.tiaozhanbei.net/",
+      "note": "先找校团委通知，再按学校系统提交。",
+      "pinned": true,
+      "source": "共青团中央等",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "先找校团委通知，再按学校系统提交。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-cet",
+      "category": "exam",
+      "title": "全国大学英语四、六级考试（CET）",
+      "when": "每年上半年、下半年各一次",
+      "organizer": "教育部教育考试院",
+      "audience": "符合报考条件的在校生",
+      "fee": "以报名系统为准",
+      "url": "https://cet.neea.edu.cn/",
+      "note": "报名窗口较短，通常由学校教务处发布。",
+      "pinned": true,
+      "source": "教育部教育考试院",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "报名窗口较短，通常由学校教务处发布。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-ielts",
+      "category": "exam",
+      "title": "雅思（IELTS）考试日历",
+      "when": "全年多个考试日期",
+      "organizer": "教育部教育考试院",
+      "audience": "社会考生及在校生",
+      "fee": "以官网为准",
+      "url": "https://ielts.neea.cn/",
+      "note": "可提前查看考位和报名截止日期。",
+      "pinned": false,
+      "source": "教育部教育考试院",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "可提前查看考位和报名截止日期。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-toefl",
+      "category": "exam",
+      "title": "托福 iBT 考试日历",
+      "when": "全年多个考试日期",
+      "organizer": "教育部教育考试院",
+      "audience": "社会考生及在校生",
+      "fee": "以官网为准",
+      "url": "https://toefl.neea.cn/",
+      "note": "考位和考试形式以官网当期安排为准。",
+      "pinned": false,
+      "source": "教育部教育考试院",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "考位和考试形式以官网当期安排为准。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-teacher",
+      "category": "exam",
+      "title": "中小学教师资格考试（NTCE）",
+      "when": "通常每年上半年、下半年各一次",
+      "organizer": "教育部教育考试院",
+      "audience": "符合学历和报考条件者",
+      "fee": "以各省公告为准",
+      "url": "https://ntce.neea.edu.cn/",
+      "note": "笔试、面试报名时间不同，需看本省公告。",
+      "pinned": false,
+      "source": "教育部教育考试院",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "笔试、面试报名时间不同，需看本省公告。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-ncre",
+      "category": "exam",
+      "title": "全国计算机等级考试（NCRE）",
+      "when": "通常每年上半年、下半年各一次",
+      "organizer": "教育部教育考试院",
+      "audience": "在校生及社会考生",
+      "fee": "以报名系统为准",
+      "url": "https://ncre.neea.edu.cn/",
+      "note": "开考科目和报名时间按各省级承办机构公告。",
+      "pinned": false,
+      "source": "教育部教育考试院",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "开考科目和报名时间按各省级承办机构公告。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-csc",
+      "category": "exchange",
+      "title": "国家留学基金委公派与交流项目",
+      "when": "按项目简章分批申报",
+      "organizer": "国家留学基金管理委员会",
+      "audience": "符合项目条件的学生和教师",
+      "fee": "部分项目资助国际旅费或生活费",
+      "url": "https://www.csc.edu.cn/",
+      "note": "“资助”不等于全部免费，需逐项看简章。",
+      "pinned": true,
+      "source": "国家留学基金管理委员会",
+      "publishedAt": "",
+      "location": "以项目通知为准",
+      "summary": "“资助”不等于全部免费，需逐项看简章。",
+      "upcoming": false,
+      "calendar": true
+    },
+    {
+      "id": "campus-f9eadd0051",
+      "category": "lecture",
+      "title": "关于举办2027年新年音乐会的通知",
+      "organizer": "中南财经政法大学通知公告",
+      "publishedAt": "2026-12-19",
+      "when": "2027年，具体时间见通知",
+      "deadline": "",
+      "audience": "以通知为准",
+      "fee": "详见通知",
+      "location": "中南财经政法大学（以通知为准）",
+      "url": "https://tw.zuel.edu.cn/2026/1219/c4353a450858/page.htm",
+      "source": "中南财经政法大学通知公告",
+      "summary": "来自学校公开通知，点击查看活动或报名详情。",
+      "pinned": false,
+      "upcoming": true
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-d92de2277b",
+      "title": "2026年南昌市大学生乡村医生专项计划招聘公告",
+      "employer": "南昌市大学生乡村医生专项计划",
+      "employerType": "事业编",
+      "jobType": "fulltime",
+      "region": "南昌",
+      "location": "南昌",
+      "publishedAt": "2026-11-02",
+      "deadline": "",
+      "source": "江西省人事考试网",
+      "sourceUrl": "http://www.jxpta.com/jxsrskszx/gzdt412/pc/content/content_2117064663330521088.html",
+      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
+      "requirements": {
+        "degree": "未知",
+        "party": "未知",
+        "ageMax": null,
+        "experienceMax": null,
+        "freshOnly": false,
+        "gradYear": null,
+        "nightShift": false,
+        "majorUnlimited": false,
+        "majorText": "",
+        "location": "南昌",
+        "deadline": "",
+        "unknown": true
+      },
+      "verified": true,
+      "fetchedAt": "2026-12-26T14:43:40.211Z"
+    },
+    {
+      "id": "job-0a7346a60c",
+      "title": "宜春市2026年度市直事业单位公开选调工作人员公告",
+      "employer": "宜春市度市直事业单位公开选调",
+      "employerType": "事业编",
+      "jobType": "fulltime",
+      "region": "江西",
+      "location": "江西",
+      "publishedAt": "2026-10-29",
+      "deadline": "",
+      "source": "江西省人事考试网",
+      "sourceUrl": "http://www.jxpta.com/jxsrskszx/gzdt863/pc/content/content_2115652254061625344.html",
+      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
+      "requirements": {
+        "degree": "博士",
+        "party": "党员",
+        "ageMax": null,
+        "experienceMax": 2,
+        "freshOnly": false,
+        "gradYear": null,
+        "nightShift": false,
+        "majorUnlimited": false,
+        "majorText": "2.具有良好的专业素质，品行端正 ，勇于担当，实绩突出，群众公认",
+        "location": "江西",
+        "deadline": "",
+        "unknown": false
+      },
+      "verified": true,
+      "fetchedAt": "2026-12-26T14:43:40.244Z"
+    },
+    {
+      "id": "job-5e7a0a57f9",
+      "title": "湖北汽车工业学院2026年第二批人才引进公告",
+      "employer": "湖北汽车工业学院第二批人才引进",
+      "employerType": "高校",
+      "jobType": "fulltime",
+      "region": "湖北",
+      "location": "湖北",
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-31",
+      "source": "湖北省事业单位公开招聘",
+      "sourceUrl": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202612/t20261202_6138887.shtml",
+      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
+      "requirements": {
+        "degree": "未知",
+        "party": "未知",
+        "ageMax": 38,
+        "experienceMax": null,
+        "freshOnly": false,
+        "gradYear": 2026,
+        "nightShift": false,
+        "majorUnlimited": false,
+        "majorText": "经过50余年发展，学校已经成为覆盖工、管、理、经、文、法、艺等七大学科门类的多科性应用型大学，被誉为“卓越汽车工程师的摇篮”",
+        "location": "湖北",
+        "deadline": "2026-12-31",
+        "unknown": true
+      },
+      "verified": true,
+      "fetchedAt": "2026-12-26T14:43:40.283Z"
+    },
+    {
+      "id": "job-6cf1617b26",
+      "title": "湖北文理学院2026年第二批人才引进公告",
+      "employer": "湖北文理学院第二批人才引进",
+      "employerType": "高校",
+      "jobType": "fulltime",
+      "region": "湖北",
+      "location": "湖北",
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-31",
+      "source": "湖北省事业单位公开招聘",
+      "sourceUrl": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202612/t20261202_6138883.shtml",
+      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
+      "requirements": {
+        "degree": "博士",
+        "party": "未知",
+        "ageMax": 38,
+        "experienceMax": null,
+        "freshOnly": false,
+        "gradYear": 2026,
+        "nightShift": false,
+        "majorUnlimited": false,
+        "majorText": "学校开设本科专业60个，涵盖经济学、法学、教育学、文学、理学、工学、医学、管理学、艺术学等9大学科门类，全日制在校生20000余人",
+        "location": "湖北",
+        "deadline": "2026-12-31",
+        "unknown": false
+      },
+      "verified": true,
+      "fetchedAt": "2026-12-26T14:43:40.300Z"
+    },
+    {
+      "id": "job-c024dfa097",
+      "title": "武汉纺织大学2026年人才引进补充公告",
+      "employer": "武汉纺织大学人才引进补充",
+      "employerType": "高校",
+      "jobType": "fulltime",
+      "region": "武汉",
+      "location": "武汉",
+      "publishedAt": "2026-10-20",
+      "deadline": "",
+      "source": "湖北省事业单位公开招聘",
+      "sourceUrl": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202610/t20261020_6036022.shtml",
+      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
+      "requirements": {
+        "degree": "未知",
+        "party": "未知",
+        "ageMax": null,
+        "experienceMax": null,
+        "freshOnly": false,
+        "gradYear": null,
+        "nightShift": false,
+        "majorUnlimited": false,
+        "majorText": "具体如下： 1.专任教师2（岗位代码：42000109600026022）所需专业增加：“ 0807动力工程及工程热物理，0858能源动力”",
+        "location": "武汉",
+        "deadline": "",
+        "unknown": true
+      },
+      "verified": true,
+      "fetchedAt": "2026-12-26T14:43:40.455Z"
+    }
+  ],
+  "scrapedCampus": [
+    {
+      "id": "campus-f9eadd0051",
+      "category": "lecture",
+      "title": "关于举办2027年新年音乐会的通知",
+      "organizer": "中南财经政法大学通知公告",
+      "publishedAt": "2026-12-19",
+      "when": "2027年，具体时间见通知",
+      "deadline": "",
+      "audience": "以通知为准",
+      "fee": "详见通知",
+      "location": "中南财经政法大学（以通知为准）",
+      "url": "https://tw.zuel.edu.cn/2026/1219/c4353a450858/page.htm",
+      "source": "中南财经政法大学通知公告",
+      "summary": "来自学校公开通知，点击查看活动或报名详情。",
+      "pinned": false,
+      "upcoming": true
+    }
+  ],
+  "jobStatus": [
+    {
+      "source": "江西省人事考试网",
+      "ok": true,
+      "message": "候选 2 条"
+    },
+    {
+      "source": "湖北省事业单位公开招聘",
+      "ok": true,
+      "message": "候选 6 条"
+    },
+    {
+      "source": "中南财经政法大学通知公告",
+      "ok": true,
+      "message": "候选 0 条"
+    }
+  ],
+  "campusSources": [
+    {
+      "id": "zuel_notice",
+      "name": "中南财经政法大学通知公告",
+      "url": "https://www.zuel.edu.cn/notice/"
+    },
+    {
+      "id": "zuel_tw",
+      "name": "中南财经政法大学团委",
+      "url": "https://tw.zuel.edu.cn/"
+    },
+    {
+      "id": "zuel_gjc",
+      "name": "中南财经政法大学国际交流部",
+      "url": "https://gjc.zuel.edu.cn/"
+    },
+    {
+      "id": "zuel_yjsy",
+      "name": "中南财经政法大学研究生院",
+      "url": "https://yjsy.zuel.edu.cn/"
+    }
+  ],
+  "jobSources": [
+    {
+      "id": "jxpta",
+      "name": "江西省人事考试网",
+      "url": "http://www.jxpta.com/"
+    },
+    {
+      "id": "hubei_sydw",
+      "name": "湖北省事业单位公开招聘",
+      "url": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/"
+    },
+    {
+      "id": "zuel_jobs",
+      "name": "中南财经政法大学通知公告",
+      "url": "https://www.zuel.edu.cn/notice/"
+    }
+  ]
+}

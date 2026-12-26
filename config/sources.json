@@ -1,0 +1,56 @@
+[
+  {
+    "id": "gov",
+    "name": "中国政府网",
+    "group": "中国时政",
+    "url": "https://www.gov.cn/",
+    "category": "china",
+    "note": "要闻、政策文件、政策解读、部委回应",
+    "enabled": true
+  },
+  {
+    "id": "xinhua_world",
+    "name": "新华网国际",
+    "group": "国际时政",
+    "url": "https://www.news.cn/world/",
+    "category": "international",
+    "note": "国际时政、全球经济与地区局势",
+    "enabled": true
+  },
+  {
+    "id": "un",
+    "name": "联合国新闻",
+    "group": "国际时政",
+    "url": "https://news.un.org/zh/",
+    "category": "international",
+    "note": "联合国机构、全球治理与公共卫生",
+    "enabled": true
+  },
+  {
+    "id": "cas",
+    "name": "中国科学院",
+    "group": "学术与高教",
+    "url": "https://www.cas.cn/yw/",
+    "category": "academic",
+    "note": "科研进展、科技政策与院所动态",
+    "enabled": true
+  },
+  {
+    "id": "most",
+    "name": "科技部",
+    "group": "学术与高教",
+    "url": "https://www.most.gov.cn/kjbgz/",
+    "category": "academic",
+    "note": "科技政策、研发计划与科研管理",
+    "enabled": true
+  },
+  {
+    "id": "moe",
+    "name": "教育部",
+    "group": "学术与高教",
+    "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/",
+    "category": "academic",
+    "note": "教育政策、高校工作与人才培养",
+    "enabled": true
+  }
+]

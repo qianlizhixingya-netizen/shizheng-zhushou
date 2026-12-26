@@ -1,0 +1,13 @@
+{
+  "name": "shizheng-zhushou",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "时政研习室：自动聚合权威时政与学术新闻，一键复制给 ChatGPT 深度解读",
+  "scripts": {
+    "update": "node scripts/update-news.mjs && node scripts/update-extras.mjs",
+    "update:offline": "node scripts/update-news.mjs --offline && node scripts/update-extras.mjs --offline",
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

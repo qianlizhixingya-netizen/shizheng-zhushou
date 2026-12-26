@@ -1,0 +1,5 @@
+[
+  {"id":"jxpta","name":"江西省人事考试网","url":"http://www.jxpta.com/","parser":"jxpta","employerType":"事业编","region":"江西","enabled":true,"maxAgeDays":60},
+  {"id":"hubei_sydw","name":"湖北省事业单位公开招聘","url":"https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/","parser":"list","employerType":"事业编","region":"湖北","enabled":true,"maxAgeDays":75,"include":"招聘|人才引进|选聘|引进公告","exclude":"公示|成绩|面试|体检|考察|拟聘"},
+  {"id":"zuel_jobs","name":"中南财经政法大学通知公告","url":"https://www.zuel.edu.cn/notice/","parser":"list","employerType":"高校","region":"武汉","enabled":true,"maxAgeDays":60,"include":"招聘|人事|行政|管理|辅导员|教辅|合同制|派遣|实习","exclude":"招生|考试|成绩|拟聘|公示"}
+]

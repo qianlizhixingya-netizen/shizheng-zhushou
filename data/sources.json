@@ -1,0 +1,38 @@
+[
+  {
+    "group": "中国时政",
+    "name": "中国政府网",
+    "url": "https://www.gov.cn/",
+    "note": "要闻、政策文件、政策解读、部委回应"
+  },
+  {
+    "group": "国际时政",
+    "name": "新华网国际",
+    "url": "https://www.news.cn/world/",
+    "note": "国际时政、全球经济与地区局势"
+  },
+  {
+    "group": "国际时政",
+    "name": "联合国新闻",
+    "url": "https://news.un.org/zh/",
+    "note": "联合国机构、全球治理与公共卫生"
+  },
+  {
+    "group": "学术与高教",
+    "name": "中国科学院",
+    "url": "https://www.cas.cn/yw/",
+    "note": "科研进展、科技政策与院所动态"
+  },
+  {
+    "group": "学术与高教",
+    "name": "科技部",
+    "url": "https://www.most.gov.cn/kjbgz/",
+    "note": "科技政策、研发计划与科研管理"
+  },
+  {
+    "group": "学术与高教",
+    "name": "教育部",
+    "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/",
+    "note": "教育政策、高校工作与人才培养"
+  }
+]
