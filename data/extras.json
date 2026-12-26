@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:43:40.455Z",
+  "generatedAt": "2026-12-26T15:53:26.739Z",
   "examLibrary": [
     {
       "id": "gk-2021-dishi-community",
@@ -346,86 +346,9 @@
       "summary": "“资助”不等于全部免费，需逐项看简章。",
       "upcoming": false,
       "calendar": true
-    },
-    {
-      "id": "campus-f9eadd0051",
-      "category": "lecture",
-      "title": "关于举办2027年新年音乐会的通知",
-      "organizer": "中南财经政法大学通知公告",
-      "publishedAt": "2026-12-19",
-      "when": "2027年，具体时间见通知",
-      "deadline": "",
-      "audience": "以通知为准",
-      "fee": "详见通知",
-      "location": "中南财经政法大学（以通知为准）",
-      "url": "https://tw.zuel.edu.cn/2026/1219/c4353a450858/page.htm",
-      "source": "中南财经政法大学通知公告",
-      "summary": "来自学校公开通知，点击查看活动或报名详情。",
-      "pinned": false,
-      "upcoming": true
     }
   ],
   "jobs": [
-    {
-      "id": "job-d92de2277b",
-      "title": "2026年南昌市大学生乡村医生专项计划招聘公告",
-      "employer": "南昌市大学生乡村医生专项计划",
-      "employerType": "事业编",
-      "jobType": "fulltime",
-      "region": "南昌",
-      "location": "南昌",
-      "publishedAt": "2026-11-02",
-      "deadline": "",
-      "source": "江西省人事考试网",
-      "sourceUrl": "http://www.jxpta.com/jxsrskszx/gzdt412/pc/content/content_2117064663330521088.html",
-      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
-      "requirements": {
-        "degree": "未知",
-        "party": "未知",
-        "ageMax": null,
-        "experienceMax": null,
-        "freshOnly": false,
-        "gradYear": null,
-        "nightShift": false,
-        "majorUnlimited": false,
-        "majorText": "",
-        "location": "南昌",
-        "deadline": "",
-        "unknown": true
-      },
-      "verified": true,
-      "fetchedAt": "2026-12-26T14:43:40.211Z"
-    },
-    {
-      "id": "job-0a7346a60c",
-      "title": "宜春市2026年度市直事业单位公开选调工作人员公告",
-      "employer": "宜春市度市直事业单位公开选调",
-      "employerType": "事业编",
-      "jobType": "fulltime",
-      "region": "江西",
-      "location": "江西",
-      "publishedAt": "2026-10-29",
-      "deadline": "",
-      "source": "江西省人事考试网",
-      "sourceUrl": "http://www.jxpta.com/jxsrskszx/gzdt863/pc/content/content_2115652254061625344.html",
-      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
-      "requirements": {
-        "degree": "博士",
-        "party": "党员",
-        "ageMax": null,
-        "experienceMax": 2,
-        "freshOnly": false,
-        "gradYear": null,
-        "nightShift": false,
-        "majorUnlimited": false,
-        "majorText": "2.具有良好的专业素质，品行端正 ，勇于担当，实绩突出，群众公认",
-        "location": "江西",
-        "deadline": "",
-        "unknown": false
-      },
-      "verified": true,
-      "fetchedAt": "2026-12-26T14:43:40.244Z"
-    },
     {
       "id": "job-5e7a0a57f9",
       "title": "湖北汽车工业学院2026年第二批人才引进公告",
@@ -454,7 +377,7 @@
         "unknown": true
       },
       "verified": true,
-      "fetchedAt": "2026-12-26T14:43:40.283Z"
+      "fetchedAt": "2026-12-26T15:53:26.738Z"
     },
     {
       "id": "job-6cf1617b26",
@@ -484,7 +407,7 @@
         "unknown": false
       },
       "verified": true,
-      "fetchedAt": "2026-12-26T14:43:40.300Z"
+      "fetchedAt": "2026-12-26T15:53:26.728Z"
     },
     {
       "id": "job-c024dfa097",
@@ -514,33 +437,15 @@
         "unknown": true
       },
       "verified": true,
-      "fetchedAt": "2026-12-26T14:43:40.455Z"
+      "fetchedAt": "2026-12-26T15:53:26.660Z"
     }
   ],
-  "scrapedCampus": [
-    {
-      "id": "campus-f9eadd0051",
-      "category": "lecture",
-      "title": "关于举办2027年新年音乐会的通知",
-      "organizer": "中南财经政法大学通知公告",
-      "publishedAt": "2026-12-19",
-      "when": "2027年，具体时间见通知",
-      "deadline": "",
-      "audience": "以通知为准",
-      "fee": "详见通知",
-      "location": "中南财经政法大学（以通知为准）",
-      "url": "https://tw.zuel.edu.cn/2026/1219/c4353a450858/page.htm",
-      "source": "中南财经政法大学通知公告",
-      "summary": "来自学校公开通知，点击查看活动或报名详情。",
-      "pinned": false,
-      "upcoming": true
-    }
-  ],
+  "scrapedCampus": [],
   "jobStatus": [
     {
       "source": "江西省人事考试网",
-      "ok": true,
-      "message": "候选 2 条"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "source": "湖北省事业单位公开招聘",
@@ -549,8 +454,8 @@
     },
     {
       "source": "中南财经政法大学通知公告",
-      "ok": true,
-      "message": "候选 0 条"
+      "ok": false,
+      "message": "fetch failed"
     }
   ],
   "campusSources": [
