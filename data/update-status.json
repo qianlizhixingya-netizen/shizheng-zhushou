@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-26T22:58:48.828Z",
-  "durationMs": 6598,
+  "runAt": "2026-12-27T23:00:41.486Z",
+  "durationMs": 8081,
   "offline": false,
-  "liveArticles": 25,
-  "liveAdded": 7,
-  "totalDays": 8,
-  "totalArticles": 57,
+  "liveArticles": 16,
+  "liveAdded": 9,
+  "totalDays": 9,
+  "totalArticles": 63,
   "sources": [
     {
       "source": "中国政府网",
@@ -15,7 +15,7 @@
     {
       "source": "新华网国际",
       "ok": true,
-      "message": "首页候选 32 条"
+      "message": "首页候选 33 条"
     },
     {
       "source": "联合国新闻",
@@ -24,8 +24,8 @@
     },
     {
       "source": "中国科学院",
-      "ok": true,
-      "message": "首页候选 4 条"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "source": "科技部",
@@ -35,7 +35,7 @@
     {
       "source": "教育部",
       "ok": true,
-      "message": "首页候选 4 条"
+      "message": "首页候选 1 条"
     }
   ]
 }

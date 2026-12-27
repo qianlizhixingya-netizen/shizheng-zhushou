@@ -20,11 +20,11 @@
     "国际主线：全球经济承压、数字政府安全、网络犯罪治理与地区冲突并存，可把“全球治理赤字”和“数字治理能力”联系起来理解。"
   ],
   "stats": {
-    "days": 8,
-    "total": 57,
+    "days": 9,
+    "total": 63,
     "byCategory": {
       "china": 20,
-      "international": 28,
+      "international": 34,
       "academic": 9
     }
   },
@@ -91,6 +91,20 @@
       "category": "international",
       "source": "新华网",
       "articleId": ""
+    },
+    {
+      "date": "2026-12-27",
+      "title": "新华述评丨引领创新 为世界经济开辟更广阔发展空间——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之三",
+      "category": "international",
+      "source": "新华网国际",
+      "articleId": "i-ce57d771b1"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "“为推动世界经济增长汇聚创新力量”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（三）",
+      "category": "international",
+      "source": "新华网国际",
+      "articleId": "i-7d526e9070"
     }
   ],
   "mpaTopics": [
