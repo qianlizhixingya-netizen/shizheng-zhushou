@@ -20,12 +20,12 @@
     "国际主线：全球经济承压、数字政府安全、网络犯罪治理与地区冲突并存，可把“全球治理赤字”和“数字治理能力”联系起来理解。"
   ],
   "stats": {
-    "days": 9,
-    "total": 63,
+    "days": 11,
+    "total": 79,
     "byCategory": {
-      "china": 20,
-      "international": 34,
-      "academic": 9
+      "china": 25,
+      "international": 43,
+      "academic": 11
     }
   },
   "timeline": [
@@ -105,6 +105,34 @@
       "category": "international",
       "source": "新华网国际",
       "articleId": "i-7d526e9070"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
+      "category": "china",
+      "source": "中国政府网",
+      "articleId": "c-182a055382"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "李强主持中柬泰三方领导人会晤",
+      "category": "china",
+      "source": "中国政府网",
+      "articleId": "c-b12a2b839d"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "安理会通过黎巴嫩问题决议 联黎部队将于年底结束任务并启动撤离",
+      "category": "international",
+      "source": "联合国新闻",
+      "articleId": "i-e8aa0ac1e1"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "联合国伊朗问题独立国际实况调查团",
+      "category": "international",
+      "source": "联合国新闻",
+      "articleId": "i-31cc6ac8b6"
     }
   ],
   "mpaTopics": [

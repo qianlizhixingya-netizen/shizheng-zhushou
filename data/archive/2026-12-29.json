@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "id": "i-e8aa0ac1e1",
+      "category": "international",
+      "title": "安理会通过黎巴嫩问题决议 联黎部队将于年底结束任务并启动撤离",
+      "url": "https://news.un.org/zh/story/2026/12/1143387",
+      "source": "联合国新闻",
+      "sourceId": "un",
+      "publishedAt": "2026-12-29",
+      "excerpt": "",
+      "score": 30,
+      "fullText": "",
+      "fullTextStatus": "unavailable",
+      "uses": [
+        {
+          "label": "面试",
+          "text": "面试中可用于国际形势、全球治理、中国外交等综合分析题；先讲事实，再讲影响和中国立场。"
+        },
+        {
+          "label": "申论",
+          "text": "可作为“全球治理、开放型世界经济、人类命运共同体”等申论主题的国际背景材料。"
+        },
+        {
+          "label": "MPA选题",
+          "text": "可延伸“全球治理机制、国际组织、比较公共政策”等选题，常用比较案例研究、文本分析或访谈。"
+        }
+      ],
+      "tags": [
+        "面试",
+        "申论",
+        "MPA选题"
+      ],
+      "_editionDate": "2026-12-29",
+      "examTags": []
+    },
+    {
+      "id": "i-31cc6ac8b6",
+      "category": "international",
+      "title": "联合国伊朗问题独立国际实况调查团",
+      "url": "https://news.un.org/zh/story/2026/09/1142812",
+      "source": "联合国新闻",
+      "sourceId": "un",
+      "publishedAt": "2026-12-29",
+      "excerpt": "",
+      "score": 30,
+      "fullText": "",
+      "fullTextStatus": "unavailable",
+      "uses": [
+        {
+          "label": "面试",
+          "text": "面试中可用于国际形势、全球治理、中国外交等综合分析题；先讲事实，再讲影响和中国立场。"
+        },
+        {
+          "label": "申论",
+          "text": "可作为“全球治理、开放型世界经济、人类命运共同体”等申论主题的国际背景材料。"
+        },
+        {
+          "label": "MPA选题",
+          "text": "可延伸“全球治理机制、国际组织、比较公共政策”等选题，常用比较案例研究、文本分析或访谈。"
+        },
+        {
+          "label": "考公常识",
+          "text": "容易以时政常识形式考查国际组织、重要会议、地区热点和中国的立场主张。"
+        }
+      ],
+      "tags": [
+        "面试",
+        "申论",
+        "MPA选题",
+        "考公常识"
+      ],
+      "_editionDate": "2026-12-29",
+      "examTags": []
+    }
+  ],
+  "brief": [
+    {
+      "category": "international",
+      "title": "安理会通过黎巴嫩问题决议 联黎部队将于年底结束任务并启动撤离",
+      "articleId": "i-e8aa0ac1e1"
+    }
+  ],
+  "updatedAt": "2026-12-28T23:10:20.555Z"
+}
