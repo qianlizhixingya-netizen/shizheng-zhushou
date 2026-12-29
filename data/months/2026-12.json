@@ -21,11 +21,11 @@
   ],
   "stats": {
     "days": 11,
-    "total": 79,
+    "total": 95,
     "byCategory": {
-      "china": 25,
-      "international": 43,
-      "academic": 11
+      "china": 26,
+      "international": 54,
+      "academic": 15
     }
   },
   "timeline": [
