@@ -1,5 +1,5 @@
 {
-  "status": "月末总结 · 持续更新",
+  "status": "月末总结 · 已定稿",
   "intro": "12月的政策主线围绕“稳增长、扩内需、稳就业、防风险”展开，同时把教育科技人才、人工智能治理与高水平对外开放放在更突出的位置。",
   "keywords": [
     "中央经济工作会议",
@@ -20,12 +20,12 @@
     "国际主线：全球经济承压、数字政府安全、网络犯罪治理与地区冲突并存，可把“全球治理赤字”和“数字治理能力”联系起来理解。"
   ],
   "stats": {
-    "days": 11,
-    "total": 95,
+    "days": 13,
+    "total": 121,
     "byCategory": {
-      "china": 26,
-      "international": 54,
-      "academic": 15
+      "china": 32,
+      "international": 72,
+      "academic": 17
     }
   },
   "timeline": [
@@ -133,6 +133,27 @@
       "category": "international",
       "source": "联合国新闻",
       "articleId": "i-31cc6ac8b6"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "李强签署国务院令 公布《中华人民共和国反间谍法实施条例》",
+      "category": "china",
+      "source": "中国政府网",
+      "articleId": "c-a1c3436578"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "党和国家领导人习近平、李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希、韩正等，同首都各界群众一起观看演出，喜迎新年的到来",
+      "category": "china",
+      "source": "中国政府网",
+      "articleId": "c-bb08b86d93"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "人权高专警告针对同性恋等性少数群体的袭击和歧视日益加剧",
+      "category": "international",
+      "source": "联合国新闻",
+      "articleId": "i-7d9c5283c7"
     }
   ],
   "mpaTopics": [

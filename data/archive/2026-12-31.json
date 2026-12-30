@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "id": "i-7d9c5283c7",
+      "category": "international",
+      "title": "人权高专警告针对同性恋等性少数群体的袭击和歧视日益加剧",
+      "url": "https://news.un.org/zh/story/2026/12/1143419",
+      "source": "联合国新闻",
+      "sourceId": "un",
+      "publishedAt": "2026-12-31",
+      "excerpt": "",
+      "score": 30,
+      "fullText": "",
+      "fullTextStatus": "unavailable",
+      "uses": [
+        {
+          "label": "面试",
+          "text": "面试中可用于国际形势、全球治理、中国外交等综合分析题；先讲事实，再讲影响和中国立场。"
+        },
+        {
+          "label": "申论",
+          "text": "可作为“全球治理、开放型世界经济、人类命运共同体”等申论主题的国际背景材料。"
+        },
+        {
+          "label": "MPA选题",
+          "text": "可延伸“全球治理机制、国际组织、比较公共政策”等选题，常用比较案例研究、文本分析或访谈。"
+        }
+      ],
+      "tags": [
+        "面试",
+        "申论",
+        "MPA选题"
+      ],
+      "_editionDate": "2026-12-31",
+      "examTags": []
+    }
+  ],
+  "brief": [
+    {
+      "category": "international",
+      "title": "人权高专警告针对同性恋等性少数群体的袭击和歧视日益加剧",
+      "articleId": "i-7d9c5283c7"
+    }
+  ],
+  "updatedAt": "2026-12-30T23:06:18.520Z"
+}
