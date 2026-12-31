@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:06:43.595Z",
+  "generatedAt": "2026-12-31T23:05:40.143Z",
   "examLibrary": [
     {
       "id": "gk-2021-dishi-community",
@@ -350,66 +350,6 @@
   ],
   "jobs": [
     {
-      "id": "job-5e7a0a57f9",
-      "title": "湖北汽车工业学院2026年第二批人才引进公告",
-      "employer": "湖北汽车工业学院第二批人才引进",
-      "employerType": "高校",
-      "jobType": "fulltime",
-      "region": "湖北",
-      "location": "湖北",
-      "publishedAt": "2026-12-02",
-      "deadline": "2026-12-31",
-      "source": "湖北省事业单位公开招聘",
-      "sourceUrl": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202612/t20261202_6138887.shtml",
-      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
-      "requirements": {
-        "degree": "未知",
-        "party": "未知",
-        "ageMax": 38,
-        "experienceMax": null,
-        "freshOnly": false,
-        "gradYear": 2026,
-        "nightShift": false,
-        "majorUnlimited": false,
-        "majorText": "经过50余年发展，学校已经成为覆盖工、管、理、经、文、法、艺等七大学科门类的多科性应用型大学，被誉为“卓越汽车工程师的摇篮”",
-        "location": "湖北",
-        "deadline": "2026-12-31",
-        "unknown": true
-      },
-      "verified": true,
-      "fetchedAt": "2026-12-30T23:06:43.512Z"
-    },
-    {
-      "id": "job-6cf1617b26",
-      "title": "湖北文理学院2026年第二批人才引进公告",
-      "employer": "湖北文理学院第二批人才引进",
-      "employerType": "高校",
-      "jobType": "fulltime",
-      "region": "湖北",
-      "location": "湖北",
-      "publishedAt": "2026-12-02",
-      "deadline": "2026-12-31",
-      "source": "湖北省事业单位公开招聘",
-      "sourceUrl": "https://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202612/t20261202_6138883.shtml",
-      "summary": "由官方公开招聘页面自动提取，具体资格条件请以原文及岗位表为准。",
-      "requirements": {
-        "degree": "博士",
-        "party": "未知",
-        "ageMax": 38,
-        "experienceMax": null,
-        "freshOnly": false,
-        "gradYear": 2026,
-        "nightShift": false,
-        "majorUnlimited": false,
-        "majorText": "学校开设本科专业60个，涵盖经济学、法学、教育学、文学、理学、工学、医学、管理学、艺术学等9大学科门类，全日制在校生20000余人",
-        "location": "湖北",
-        "deadline": "2026-12-31",
-        "unknown": false
-      },
-      "verified": true,
-      "fetchedAt": "2026-12-30T23:06:43.513Z"
-    },
-    {
       "id": "job-c024dfa097",
       "title": "武汉纺织大学2026年人才引进补充公告",
       "employer": "武汉纺织大学人才引进补充",
@@ -437,7 +377,7 @@
         "unknown": true
       },
       "verified": true,
-      "fetchedAt": "2026-12-30T23:06:43.417Z"
+      "fetchedAt": "2026-12-31T23:05:40.071Z"
     }
   ],
   "scrapedCampus": [],
