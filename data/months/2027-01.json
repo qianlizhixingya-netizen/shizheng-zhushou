@@ -13,10 +13,10 @@
   ],
   "stats": {
     "days": 1,
-    "total": 1,
+    "total": 8,
     "byCategory": {
-      "china": 0,
-      "international": 1,
+      "china": 2,
+      "international": 6,
       "academic": 0
     }
   },
